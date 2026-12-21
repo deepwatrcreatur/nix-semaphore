@@ -9,11 +9,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "semaphore";
-  version = "2.17.33";
+  version = "2.20.26";
 
   src = fetchurl {
     url = "https://github.com/semaphoreui/semaphore/releases/download/v${version}/semaphore_${version}_linux_amd64.tar.gz";
-    sha256 = "sha256-Cgxho5so6HJB9TWcSLARFryoUpZ1ByOrzgD4dULlnmw=";
+    sha256 = "sha256-JARdpGVH4LsYxZxdbTATESy/l1yRCCjW6C2HM85dIto=";
   };
 
   sourceRoot = ".";
